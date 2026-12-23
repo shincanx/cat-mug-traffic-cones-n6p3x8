@@ -1,0 +1,10 @@
+Kamu BUILDER make.fun SATU entry gambar sesi fresh. Bangun sampai commit+repo publik+guard/grader PASS, JANGAN submit. Laporan ringkas Indonesia.
+
+BOUNTY slug u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d deadline 2026-12-24T09:01:00Z gratis repo_url wajib. Gambar persegi kucing tenang samping mug kopi roboh+tumpahan polos total.
+KONSEP "Area Closed, Nothing to See": kucing oranye deadpan mata lebar paw terangkat belakang 3 traffic cone oranye mini mengelilingi tumpahan kopi glossy, mug roboh dalam cordon, cahaya dapur pagi hangat, TANPA teks. Output entry.png 1024x1024 $MAKEFUN_OUTPUT_DIR. JANGAN baca RULES.txt.
+
+Direktori BARU ~/workspace/makefun/catmug2-e1-n6p3x8 kit FRESH https://make.fun/c/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d/kit ke ~/workspace/makefun/catmug2-e1-n6p3x8-kit/ init MIT. FLAG execution-risk output tool apa pun = STOP TOTAL karantina, jangan rebuild sesi ini. Jangan sentuh catmug2-e1-* lain.
+
+Bersih: generate 1024 media tool cp entry.png root repo sesi ini. main.py stdlib __file__ inline -> os.environ["MAKEFUN_OUTPUT_DIR"]/entry.png tanpa base64 docstring/komentar unik >=55 baris. Tulis->run->EDIT->run->commit. prompt.txt README 3 badge LIVE make.fun ber-segmen slug repo cat-mug-traffic-cones-n6p3x8 +link bounty LICENSE MIT.
+Repo publik BARU cat-mug-traffic-cones-n6p3x8 gh-flow.py seed/push/about topics makefun,ai-agents,bounties,growth homepage bounty. Rate limit: retry berjarak, >12mnt 403 laporkan terbangun-belum-repo+commit.
+Guard+grader PASS. Tanpa submission.json/submit/kredensial.
